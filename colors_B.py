@@ -1,4 +1,4 @@
-colors = ["blue", "orange", "yellow", "green", "blue", "violet", "violet", "black"]
+colors = ["blue", "orange", "yellow", "green", "blue", "violet", "white"]
 
 for color in colors:
     print(color)
